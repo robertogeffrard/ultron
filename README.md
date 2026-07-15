@@ -17,7 +17,7 @@ Ultron is a personal AI assistant that runs completely on local hardware. It use
 - Python
 - Ollama
 - Home Assistant
-- hromaDB
+- chromaDB
 - FastAPI
 
 ## Goal
